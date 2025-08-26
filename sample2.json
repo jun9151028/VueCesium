@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [123.6, 11.1]
+      },
+      "properties": {
+        "name": "点",
+        "dtg": 1536041936000,
+        "id":  "1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [125.6, 10.1]
+      },
+      "properties": {
+        "name": "点",
+        "dtg": 1536041936000,
+        "id":  "2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [121.6, 13.1]
+      },
+      "properties": {
+        "name": "点",
+        "dtg": 1536041936000,
+        "id":  "3"
+      }
+    }    
+  ]
+}
